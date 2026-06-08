@@ -1,0 +1,65 @@
+body{
+    font-family: Arial, sans-serif;
+    margin: 20px;
+    line-height: 1.6;
+}
+
+header{
+    text-align: center;
+}
+
+nav{
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+nav a{
+    margin: 10px;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+section{
+    margin-bottom: 30px;
+}
+
+form input,
+form textarea{
+    width: 300px;
+    padding: 8px;
+}
+
+button{
+    padding: 10px 15px;
+}
+
+footer{
+    text-align: center;
+    margin-top: 30px;
+}
+header{
+    background-color: rgb(174, 175, 232);
+    padding: 20px;
+}
+
+nav{
+    background-color: lightgray;
+    padding: 10px;
+}
+
+nav a{
+    margin: 15px;
+}
+
+section{
+    background-color: rgb(245, 245, 245);
+    padding: 15px;
+    margin: 15px 0;
+    border-radius: 10px;
+}
+
+button{
+    background-color: lightblue;
+    border: none;
+    cursor: pointer;
+}
